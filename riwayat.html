@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riwayat Transaksi | Kopi Malam</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <h1 class="logo">☕ Kopi Malam</h1>
+      <nav>
+        <a href="index.html">Menu</a>
+        <a href="pesanan.html">Pesanan <span id="cart-badge" class="badge">0</span></a>
+        <a href="riwayat.html" class="active">Riwayat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="history-header">
+      <h2>Riwayat Transaksi</h2>
+      <button id="clear-history-btn" class="btn-danger">Hapus Semua Riwayat</button>
+    </section>
+
+    <section id="history-list" class="history-list">
+      <!-- Riwayat transaksi dirender oleh JavaScript -->
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Kopi Malam - Digital Food Ordering</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

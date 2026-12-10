@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesanan | Kopi Malam</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <h1 class="logo">☕ Kopi Malam</h1>
+      <nav>
+        <a href="index.html">Menu</a>
+        <a href="pesanan.html" class="active">Pesanan <span id="cart-badge" class="badge">0</span></a>
+        <a href="riwayat.html">Riwayat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container checkout-layout">
+    <section class="cart-section">
+      <h2>Keranjang Pesanan</h2>
+      <div id="cart-items"></div>
+
+      <div class="promo-box">
+        <input type="text" id="promo-code" placeholder="Kode promo (cth: NGOPI10)">
+        <button type="button" id="apply-promo-btn">Terapkan</button>
+      </div>
+      <p id="promo-msg" class="promo-msg"></p>
+
+      <div class="summary-box">
+        <div class="summary-row"><span>Subtotal</span><span id="subtotal-text">Rp 0</span></div>
+        <div class="summary-row"><span>Diskon</span><span id="discount-text">Rp 0</span></div>
+        <div class="summary-row"><span>Pajak (10%)</span><span id="tax-text">Rp 0</span></div>
+        <div class="summary-row total"><span>Total Bayar</span><span id="total-text">Rp 0</span></div>
+      </div>
+    </section>
+
+    <section class="form-section">
+      <h2>Detail Pemesanan</h2>
+      <form id="order-form" novalidate>
+        <div class="form-group">
+          <label for="nama">Nama Pelanggan *</label>
+          <input type="text" id="nama" placeholder="Masukkan nama Anda" required>
+          <small class="error-msg" id="err-nama"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="tipe-pesanan">Tipe Pesanan</label>
+          <select id="tipe-pesanan">
+            <option value="Dine-In">Dine-In (Makan di Tempat)</option>
+            <option value="Takeaway">Takeaway (Bawa Pulang)</option>
+          </select>
+        </div>
+
+        <div class="form-group" id="meja-group">
+          <label for="no-meja">Nomor Meja *</label>
+          <input type="number" id="no-meja" min="1" max="50" placeholder="Contoh: 5">
+          <small class="error-msg" id="err-meja"></small>
+        </div>
+
+        <div class="form-group">
+          <label for="pembayaran">Metode Pembayaran</label>
+          <select id="pembayaran">
+            <option value="QRIS">QRIS</option>
+            <option value="Tunai">Tunai di Kasir</option>
+            <option value="Transfer">Transfer Bank</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-primary btn-block">Buat Pesanan</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Kopi Malam - Digital Food Ordering</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

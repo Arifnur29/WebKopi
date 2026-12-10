@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kopi Malam | Digital Food Ordering</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="container nav-container">
+      <h1 class="logo">☕ Kopi Malam</h1>
+      <nav>
+        <a href="index.html" class="active">Menu</a>
+        <a href="pesanan.html">Pesanan <span id="cart-badge" class="badge">0</span></a>
+        <a href="riwayat.html">Riwayat</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Nikmati Kopi & Sajian Terbaik</h2>
+      <p>Pesan langsung dari meja Anda. Gunakan kode promo <strong>NGOPI10</strong> untuk diskon 10%!</p>
+    </section>
+
+    <section class="filter-section">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-kategori="semua">Semua</button>
+        <button class="filter-btn" data-kategori="kopi">Kopi</button>
+        <button class="filter-btn" data-kategori="non-kopi">Non-Kopi</button>
+        <button class="filter-btn" data-kategori="makanan">Makanan</button>
+      </div>
+      <input type="text" id="search-input" placeholder="Cari menu favorit...">
+    </section>
+
+    <section id="menu-list" class="menu-grid">
+      <!-- Daftar menu dirender oleh JavaScript -->
+    </section>
+  </main>
+
+  <div id="toast" class="toast">Item ditambahkan ke keranjang!</div>
+
+  <footer>
+    <p>&copy; 2026 Kopi Malam - Digital Food Ordering</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
